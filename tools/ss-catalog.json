@@ -2127,19 +2127,6 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/31108_fm.jpg"
     },
     {
-     "name": "Realtree Escape/ Black",
-     "skus": {
-      "Adjustable": "B26795230"
-     },
-     "sizes": [
-      "Adjustable"
-     ],
-     "front": "https://www.ssactivewear.com/Images/Color/112237_f_fl.jpg",
-     "side": "https://www.ssactivewear.com/Images/Color/112237_d_fl.jpg",
-     "back": "https://www.ssactivewear.com/Images/Color/112237_b_fl.jpg",
-     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/31109_fm.jpg"
-    },
-    {
      "name": "Realtree Fishing Light Blue/ Navy",
      "skus": {
       "Adjustable": "B26795240"
@@ -5398,19 +5385,6 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/37738_fm.jpg"
     },
     {
-     "name": "Pale Banana/ Birch",
-     "skus": {
-      "M/L": "B79195400"
-     },
-     "sizes": [
-      "M/L"
-     ],
-     "front": "https://www.ssactivewear.com/Images/Color/71201_f_fl.jpg",
-     "side": "https://www.ssactivewear.com/Images/Color/71201_d_fl.jpg",
-     "back": "https://www.ssactivewear.com/Images/Color/71201_b_fl.jpg",
-     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/37739_fm.jpg"
-    },
-    {
      "name": "Patina Green/ Birch",
      "skus": {
       "M/L": "B79195600"
@@ -7093,12 +7067,10 @@
     {
      "name": "Brown",
      "skus": {
-      "One Size": "B85895550",
       "S/M": "B85895551",
       "L/XL": "B85895552"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7253,12 +7225,10 @@
     {
      "name": "Dark Navy",
      "skus": {
-      "One Size": "B85895860",
       "S/M": "B85895861",
       "L/XL": "B85895862"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7300,12 +7270,10 @@
     {
      "name": "Navy/ White",
      "skus": {
-      "One Size": "B85895010",
       "S/M": "B85895011",
       "L/XL": "B85895012"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7366,12 +7334,10 @@
     {
      "name": "Royal",
      "skus": {
-      "One Size": "B85895750",
       "S/M": "B85895751",
       "L/XL": "B85895752"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -8090,19 +8056,6 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38091_fm.jpg"
     },
     {
-     "name": "Heather Red",
-     "skus": {
-      "One Size": "B21595720"
-     },
-     "sizes": [
-      "One Size"
-     ],
-     "front": "https://www.ssactivewear.com/Images/Color/70928_f_fl.jpg",
-     "side": null,
-     "back": "https://www.ssactivewear.com/Images/Color/70928_b_fl.jpg",
-     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38092_fm.jpg"
-    },
-    {
      "name": "Heather Royal",
      "skus": {
       "One Size": "B21595760"
@@ -8168,19 +8121,6 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38096_fm.jpg"
     },
     {
-     "name": "Neon Fuchsia",
-     "skus": {
-      "One Size": "B21595690"
-     },
-     "sizes": [
-      "One Size"
-     ],
-     "front": "https://www.ssactivewear.com/Images/Color/50828_f_fl.jpg",
-     "side": null,
-     "back": "https://www.ssactivewear.com/Images/Color/50828_b_fl.jpg",
-     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38097_fm.jpg"
-    },
-    {
      "name": "Neon Green",
      "skus": {
       "One Size": "B21595160"
@@ -8231,19 +8171,6 @@
      "side": null,
      "back": "https://www.ssactivewear.com/Images/Color/43364_b_fl.jpg",
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38101_fm.jpg"
-    },
-    {
-     "name": "Red/ Gold",
-     "skus": {
-      "One Size": "B21595170"
-     },
-     "sizes": [
-      "One Size"
-     ],
-     "front": "https://www.ssactivewear.com/Images/Color/43370_f_fl.jpg",
-     "side": null,
-     "back": "https://www.ssactivewear.com/Images/Color/43370_b_fl.jpg",
-     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38102_fm.jpg"
     },
     {
      "name": "Royal Blue",
