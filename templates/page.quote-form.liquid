@@ -99,6 +99,7 @@
   </a>
 
   <form id="quoteForm" onsubmit="return false;">
+    <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty<input type="text" id="qWebsite" name="website" tabindex="-1" autocomplete="off"></label></div>
 
     <div class="q-field">
       <label for="qStyle">What hat are you looking for? <span class="q-req">*</span></label>
@@ -311,8 +312,12 @@
     return ok;
   }
 
+  var qLoaded = Date.now();
   $("qSubmit").addEventListener("click", function(){
     if (!validate()) return;
+    // spam guard: bots fill the hidden field or submit instantly. People take longer than this.
+    if (val("qWebsite")){ $("quoteForm").style.display = "none"; $("qConfirm").classList.add("show"); return; }
+    if (Date.now() - qLoaded < 4000){ var e0 = $("qErr"); e0.textContent = "Please double-check your details, then press submit again."; e0.classList.add("show"); return; }
     var btn = $("qSubmit");
     btn.disabled = true;
 
@@ -321,7 +326,7 @@
       style: val("qStyle"), requestedStyle: val("qStyle"),
       color: val("qColor"), qty: val("qQty"),
       deco: radio("qDeco"), placements: placementSummary(),
-      notes: val("qNotes") || "-", social: "-", estimate: "quote"
+      notes: val("qNotes") || "-", social: "-", estimate: "quote", hp: val("qWebsite"), elapsedMs: Date.now() - qLoaded
     };
     var files = [];
     checkedLocs().forEach(function(loc){
