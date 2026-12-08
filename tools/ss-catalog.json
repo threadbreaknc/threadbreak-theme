@@ -3225,6 +3225,32 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38706_fm.jpg"
     },
     {
+     "name": "Black/ Charcoal",
+     "skus": {
+      "Adjustable": "B43195030"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144149_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144149_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144149_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52223_fm.jpg"
+    },
+    {
+     "name": "Black/ Vegas Gold",
+     "skus": {
+      "Adjustable": "B43195040"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144150_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144150_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144150_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52224_fm.jpg"
+    },
+    {
      "name": "Black/ White",
      "skus": {
       "Adjustable": "B43195020"
@@ -3498,6 +3524,32 @@
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38722_fm.jpg"
     },
     {
+     "name": "Heather Grey/ Light Grey",
+     "skus": {
+      "Adjustable": "B43195140"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144153_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144153_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144153_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52227_fm.jpg"
+    },
+    {
+     "name": "Heather Grey/ Navy",
+     "skus": {
+      "Adjustable": "B43195150"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144154_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144154_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144154_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52228_fm.jpg"
+    },
+    {
      "name": "Heather Grey/ White",
      "skus": {
       "Adjustable": "B43195590"
@@ -3522,6 +3574,32 @@
      "side": "https://www.ssactivewear.com/Images/Color/45002_d_fl.jpg",
      "back": "https://www.ssactivewear.com/Images/Color/45002_b_fl.jpg",
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38724_fm.jpg"
+    },
+    {
+     "name": "Khaki/ Coffee",
+     "skus": {
+      "Adjustable": "B43195160"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144155_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144155_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144155_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52229_fm.jpg"
+    },
+    {
+     "name": "Khaki/ White",
+     "skus": {
+      "Adjustable": "B43195170"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144156_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144156_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144156_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52230_fm.jpg"
     },
     {
      "name": "Kryptek Highlander",
@@ -3587,6 +3665,19 @@
      "side": "https://www.ssactivewear.com/Images/Color/90895_d_fl.jpg",
      "back": "https://www.ssactivewear.com/Images/Color/90895_b_fl.jpg",
      "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/38729_fm.jpg"
+    },
+    {
+     "name": "Loden Green/ Black",
+     "skus": {
+      "Adjustable": "B43195190"
+     },
+     "sizes": [
+      "Adjustable"
+     ],
+     "front": "https://www.ssactivewear.com/Images/Color/144158_f_fl.jpg",
+     "side": "https://www.ssactivewear.com/Images/Color/144158_d_fl.jpg",
+     "back": "https://www.ssactivewear.com/Images/Color/144158_b_fl.jpg",
+     "swatch": "https://www.ssactivewear.com/Images/ColorSwatch/52232_fm.jpg"
     },
     {
      "name": "Maroon/ Grey",
