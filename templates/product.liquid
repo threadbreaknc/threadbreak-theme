@@ -1,7 +1,14 @@
 <style>
-  .tb-multi{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 13px;background:#F3EFFC;border:1.5px solid #D9CFF5;border-radius:10px;font-size:14px;line-height:1.35;color:#14121C}
-  .tb-multi b{color:#5028AA}
-  .tb-multi-strip{justify-content:center;text-align:center;margin:16px auto 0;max-width:640px}
+  .tb-multi{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:11px 14px;background:linear-gradient(135deg,#F3EFFC 0%,#EDE7FA 100%);border:1.5px solid #D9CFF5;border-radius:12px;color:#14121C;text-align:left}
+  .tb-multi-ic{flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:#5028AA;color:#fff;display:flex;align-items:center;justify-content:center}
+  .tb-multi-tx{display:flex;flex-direction:column;gap:1px;min-width:0}
+  .tb-multi-tx strong{font-size:14.5px;font-weight:700;line-height:1.25;color:#14121C}
+  .tb-multi-tx em{font-style:normal;font-size:12.5px;line-height:1.35;color:#5b5868}
+  .tb-multi-strip{display:inline-flex;margin:18px auto 0;text-align:left;max-width:100%}
+  .tb-leadcard{display:flex;align-items:flex-start;gap:11px;margin:14px 0 0;padding:12px 14px;background:#fff;border:1px solid #E2E0EA;border-radius:12px}
+  .tb-leadcard-ic{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#F3EFFC;color:#5028AA;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .tb-leadcard strong{display:block;font-size:14px;font-weight:700;color:#14121C;line-height:1.3}
+  .tb-leadcard span.tb-lc-sub{display:block;font-size:13px;color:#6B6A78;line-height:1.45;margin-top:1px}
 </style>
 {% render 'logo-prep' %}
 {%- comment -%} brand mark, matched off vendor or title {%- endcomment -%}
@@ -103,7 +110,7 @@ data-src="{{ image | img_url: '800x800', crop: 'center' }}">
 
 </div>
 {%- if product.collections contains collections['pre-made-hats'] -%}
-<div class="tb-multi"><span><b>Buy 2 or more hats, get 10% off.</b> Applied automatically at checkout.</span></div>
+<div class="tb-multi"><span class="tb-multi-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span><span class="tb-multi-tx"><strong>Any 2 premade hats, 10% off</strong><em>Mix and match any styles. Applied automatically at checkout.</em></span></div>
 {%- endif -%}
 {%- assign any_sale = false -%}
 {%- for v in product.variants -%}{%- if v.compare_at_price > v.price -%}{%- assign any_sale = true -%}{%- endif -%}{%- endfor -%}
@@ -1229,7 +1236,7 @@ data-variant-thumb="{% if variant.featured_image %}{{ variant.featured_image | i
 {%- if is_clearance -%}
 <p class="leadtime-notice">Ready to ship &middot; <strong>sold as-is</strong>, each hat has a disclosed cosmetic or production issue</p>
 {%- elsif is_premade -%}
-<p class="leadtime-plain">Made to order. Please allow up to 5 business days for your order to ship.</p>
+
 {%- elsif is_apparel -%}
 <p class="leadtime-notice">Printed to order &middot; ships in <strong>2-5 business days</strong></p>
 {%- endif -%}
@@ -1264,6 +1271,9 @@ Free shipping
 <span class="ptr-sep">·</span>
 <span class="ptr-item">✦ Made in NC</span>
 </div>
+{%- if is_premade -%}
+<div class="tb-leadcard"><span class="tb-leadcard-ic"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Made to order</strong><span class="tb-lc-sub">Please allow up to 5 business days for your order to ship.</span></div></div>
+{%- endif -%}
 
 {%- if product.metafields.custom.sticker_url != blank -%}
 <a href="{{ product.metafields.custom.sticker_url }}" class="sticker-upsell">

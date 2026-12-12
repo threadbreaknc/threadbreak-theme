@@ -1,8 +1,15 @@
 {%- if cart.item_count > 0 -%}
 <style>
-  .tb-multi{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 13px;background:#F3EFFC;border:1.5px solid #D9CFF5;border-radius:10px;font-size:14px;line-height:1.35;color:#14121C}
-  .tb-multi b{color:#5028AA}
-  .tb-multi-strip{justify-content:center;text-align:center;margin:16px auto 0;max-width:640px}
+  .tb-multi{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:11px 14px;background:linear-gradient(135deg,#F3EFFC 0%,#EDE7FA 100%);border:1.5px solid #D9CFF5;border-radius:12px;color:#14121C;text-align:left}
+  .tb-multi-ic{flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:#5028AA;color:#fff;display:flex;align-items:center;justify-content:center}
+  .tb-multi-tx{display:flex;flex-direction:column;gap:1px;min-width:0}
+  .tb-multi-tx strong{font-size:14.5px;font-weight:700;line-height:1.25;color:#14121C}
+  .tb-multi-tx em{font-style:normal;font-size:12.5px;line-height:1.35;color:#5b5868}
+  .tb-multi-strip{display:inline-flex;margin:18px auto 0;text-align:left;max-width:100%}
+  .tb-leadcard{display:flex;align-items:flex-start;gap:11px;margin:14px 0 0;padding:12px 14px;background:#fff;border:1px solid #E2E0EA;border-radius:12px}
+  .tb-leadcard-ic{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#F3EFFC;color:#5028AA;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .tb-leadcard strong{display:block;font-size:14px;font-weight:700;color:#14121C;line-height:1.3}
+  .tb-leadcard span.tb-lc-sub{display:block;font-size:13px;color:#6B6A78;line-height:1.45;margin-top:1px}
   .cart-item-qty-locked{display:inline-flex;align-items:center;padding:6px 14px;background:#F3EFFC;border:1.5px solid #E2E0EA;border-radius:8px}
   .qty-locked-label{font-weight:600;color:#14121C;font-size:0.95rem}
   .cart-tier-qty.busy{opacity:.5;pointer-events:none}
@@ -23,9 +30,9 @@
       {%- if it.product.collections contains collections['pre-made-hats'] -%}{%- assign premade_qty = premade_qty | plus: it.quantity -%}{%- endif -%}
     {%- endfor -%}
     {%- if premade_qty == 1 -%}
-      <div class="tb-multi tb-multi-strip"><span>Add <b>1 more premade hat</b> and get 10% off.</span></div>
+      <div class="tb-multi tb-multi-strip"><span class="tb-multi-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span><span class="tb-multi-tx"><strong>Add 1 more premade hat for 10% off</strong><em>Any 2 premade hats get 10% off, in any styles.</em></span></div>
     {%- elsif premade_qty >= 2 -%}
-      <div class="tb-multi tb-multi-strip"><span><b>10% off your premade hats</b> is applied at checkout.</span></div>
+      <div class="tb-multi tb-multi-strip"><span class="tb-multi-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span><span class="tb-multi-tx"><strong>10% off your premade hats</strong><em>Applied automatically at checkout.</em></span></div>
     {%- endif -%}
     <div class="cart-progress-wrap">
       {%- comment -%}
