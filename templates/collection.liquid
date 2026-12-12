@@ -1,3 +1,8 @@
+<style>
+  .tb-multi{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 13px;background:#F3EFFC;border:1.5px solid #D9CFF5;border-radius:10px;font-size:14px;line-height:1.35;color:#14121C}
+  .tb-multi b{color:#5028AA}
+  .tb-multi-strip{justify-content:center;text-align:center;margin:16px auto 0;max-width:640px}
+</style>
 <div class="collection-page">
 
   <!-- HERO -->
@@ -10,6 +15,9 @@
       {%- endif -%}
     </div>
   </section>
+  {%- if collection.handle == "pre-made-hats" -%}
+  <div class="tb-multi tb-multi-strip"><span><b>Buy 2 or more hats, get 10% off.</b> Applied automatically at checkout.</span></div>
+  {%- endif -%}
 
   <!-- SORT + COUNT BAR -->
   <div class="collection-bar">

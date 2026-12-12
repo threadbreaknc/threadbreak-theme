@@ -1,3 +1,8 @@
+<style>
+  .tb-multi{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 13px;background:#F3EFFC;border:1.5px solid #D9CFF5;border-radius:10px;font-size:14px;line-height:1.35;color:#14121C}
+  .tb-multi b{color:#5028AA}
+  .tb-multi-strip{justify-content:center;text-align:center;margin:16px auto 0;max-width:640px}
+</style>
 {% render 'logo-prep' %}
 {%- comment -%} brand mark, matched off vendor or title {%- endcomment -%}
 {%- assign brand_logo = "" -%}
@@ -97,6 +102,9 @@ data-src="{{ image | img_url: '800x800', crop: 'center' }}">
 {%- endif -%}
 
 </div>
+{%- if product.collections contains collections['pre-made-hats'] -%}
+<div class="tb-multi"><span><b>Buy 2 or more hats, get 10% off.</b> Applied automatically at checkout.</span></div>
+{%- endif -%}
 {%- assign any_sale = false -%}
 {%- for v in product.variants -%}{%- if v.compare_at_price > v.price -%}{%- assign any_sale = true -%}{%- endif -%}{%- endfor -%}
 {%- if any_sale -%}
