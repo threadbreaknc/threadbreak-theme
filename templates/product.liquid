@@ -5,6 +5,7 @@
   .tb-multi-tx strong{font-size:14.5px;font-weight:700;line-height:1.25;color:#14121C}
   .tb-multi-tx em{font-style:normal;font-size:12.5px;line-height:1.35;color:#5b5868}
   .tb-multi-strip{display:inline-flex;margin:18px auto 0;text-align:left;max-width:100%}
+  .tb-nc{display:flex;align-items:center;gap:14px;margin:18px 0 0;padding-top:16px;border-top:1px solid #E2E0EA}.tb-nc img{height:44px;width:auto}.tb-nc span{font-size:13px;color:#6B6A78;line-height:1.4}
   .tb-leadcard{display:flex;align-items:flex-start;gap:11px;margin:14px 0 0;padding:12px 14px;background:#fff;border:1px solid #E2E0EA;border-radius:12px}
   .tb-leadcard-ic{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:#F3EFFC;color:#5028AA;display:flex;align-items:center;justify-content:center;margin-top:1px}
   .tb-leadcard strong{display:block;font-size:14px;font-weight:700;color:#14121C;line-height:1.3}
@@ -1289,6 +1290,7 @@ Free shipping
 {%- endform -%}
 
 <div class="product-desc">{{ product.description }}</div>
+<div class="tb-nc"><img src="{{ 'made-in-nc-purple.png' | asset_url }}" alt="Made in NC" width="150" height="58" loading="lazy"><span>Embroidered and shipped from Burlington, NC.</span></div>
 
 {%- if is_patch_bundle -%}
 <div class="patch-laser-info">
