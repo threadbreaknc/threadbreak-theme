@@ -1586,3 +1586,48 @@ var observer = new IntersectionObserver(function(entries) {
 }, { threshold: 0.1 });
 document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
 </script>
+
+{%- if is_premade -%}
+<style>
+  .tb-sticky{display:none}
+  @media(max-width:800px){
+    .tb-sticky{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:900;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #E2E0EA;box-shadow:0 -6px 20px rgba(20,18,28,.08);transform:translateY(110%);transition:transform .22s ease}
+    .tb-sticky.on{transform:none}
+    .tb-sticky-info{flex:1 1 auto;min-width:0}
+    .tb-sticky-title{font-size:13px;font-weight:700;color:#14121C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .tb-sticky-sub{font-size:12px;color:#5028AA;font-weight:600;margin-top:1px}
+    .tb-sticky-price{font-size:15px;font-weight:700;color:#14121C}
+    .tb-sticky button{flex:0 0 auto;border:0;border-radius:10px;background:#4a1a8a;color:#fff;font-weight:700;font-size:15px;padding:13px 22px;cursor:pointer}
+    .tb-sticky button[disabled]{background:#9b97a8}
+    body.tb-has-sticky{padding-bottom:76px}
+  }
+</style>
+<div class="tb-sticky" id="tb-sticky" aria-hidden="true">
+  <div class="tb-sticky-info">
+    <div class="tb-sticky-title">{{ product.title | escape }}</div>
+    <div class="tb-sticky-sub"><span class="tb-sticky-price" id="tb-sticky-price">{{ selected_variant.price | money }}</span> &middot; Any 2 premade hats, 10% off</div>
+  </div>
+  <button type="button" id="tb-sticky-btn">Add to Cart</button>
+</div>
+<script>
+(function(){
+  var bar=document.getElementById('tb-sticky'), atc=document.getElementById('atc-btn'), price=document.getElementById('product-price'), sp=document.getElementById('tb-sticky-price'), sb=document.getElementById('tb-sticky-btn');
+  if(!bar||!atc||!window.IntersectionObserver) return;
+  function sync(){
+    if(price&&sp) sp.textContent=price.textContent;
+    sb.textContent=(atc.textContent||'Add to Cart').trim();
+    sb.disabled=atc.disabled||/sold/i.test(atc.textContent);
+  }
+  sync();
+  try{ new MutationObserver(sync).observe(atc,{childList:true,characterData:true,subtree:true,attributes:true}); if(price) new MutationObserver(sync).observe(price,{childList:true,characterData:true,subtree:true}); }catch(e){}
+  sb.addEventListener('click',function(){ if(!sb.disabled) atc.click(); });
+  var io=new IntersectionObserver(function(es){
+    var e=es[0], show=!e.isIntersecting && e.boundingClientRect.top<0;
+    bar.classList.toggle('on',show);
+    bar.setAttribute('aria-hidden',show?'false':'true');
+    document.body.classList.toggle('tb-has-sticky',show);
+  },{threshold:0});
+  io.observe(atc);
+})();
+</script>
+{%- endif -%}
