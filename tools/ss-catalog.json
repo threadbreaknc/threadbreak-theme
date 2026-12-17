@@ -7124,12 +7124,10 @@
     {
      "name": "Black/ White",
      "skus": {
-      "One Size": "B85895020",
       "S/M": "B85895021",
       "L/XL": "B85895022"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7188,12 +7186,10 @@
     {
      "name": "Caramel",
      "skus": {
-      "One Size": "B85895190",
       "S/M": "B85895191",
       "L/XL": "B85895192"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7252,12 +7248,10 @@
     {
      "name": "Charcoal/ Navy",
      "skus": {
-      "One Size": "B85895430",
       "S/M": "B85895431",
       "L/XL": "B85895432"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7299,12 +7293,10 @@
     {
      "name": "Charcoal/ White",
      "skus": {
-      "One Size": "B85895130",
       "S/M": "B85895131",
       "L/XL": "B85895132"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
@@ -7408,12 +7400,10 @@
     {
      "name": "Red/ Black",
      "skus": {
-      "One Size": "B85895720",
       "S/M": "B85895721",
       "L/XL": "B85895722"
      },
      "sizes": [
-      "One Size",
       "S/M",
       "L/XL"
      ],
